@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @CoderAjay2001.
+- 👋 Hi, I’m Ajay Kumar.
 - 👀 I’m interested in coding.
 - 🌱 I’m currently learning Data Structures And Algorithms.
 - 💞️ I’m looking to collaborate on an open source project.
